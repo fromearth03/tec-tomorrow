@@ -1,5 +1,7 @@
 # tec-tomorrow
 
+![Measured ionosphere map with Islamabad marked](pictures/cover.webp)
+
 How much will the ionosphere delay GPS signals tomorrow?
 
 The upper atmosphere is full of free electrons that slow down satellite navigation signals. The error can pass 10 metres near the equator when the Sun is active, and correction systems (SBAS) exist to remove it. This project forecasts the next day's world map of that delay and looks closely at South Asia, which lies under one of the two bands where the delay is largest.
