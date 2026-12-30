@@ -26,7 +26,7 @@ South Asia by year, in TEC units:
 
 What this shows:
 
-- The network's error is 26% below yesterday's map and 18% below the 3 day average, and it is ahead in every test year.
+- Over the whole world, the network's error is 26% below yesterday's map and 18% below the 3 day average. Over South Asia it is ahead in every test year.
 - Averaging 3 days already beats copying yesterday. A forecast that is only compared with yesterday looks better than it is.
 - The gain is largest along two bands on either side of the magnetic equator (dark blue in the figure), where the delay is largest and changes most from day to day.
 - Storms are still hard. On 11 May 2024 the delay near Islamabad fell to about half of the day before. The network saw part of the drop, yesterday's map saw none of it, and the true value was lower than both.
